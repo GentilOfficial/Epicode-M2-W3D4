@@ -49,11 +49,12 @@ function mostraNascondiImmagini() {
 }
 
 function coloraPrezzi() {
-  let colors = ["#e92828", "#fac42f", "#5ab835", "#2040f5", "#c526ca"]
+  //   let colors = ["#e92828", "#fac42f", "#5ab835", "#2040f5", "#c526ca"]
 
   const prezzi = document.querySelectorAll("tr > td:nth-child(4)")
   for (let prezzo of prezzi) {
     let random = Math.floor(Math.random() * colors.length)
-    prezzo.style.color = colors[random]
+    // prezzo.style.color = colors[random]
+    prezzo.style.color = "#" + Math.floor(Math.random() * 16777215).toString(16)
   }
 }
