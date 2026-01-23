@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-size: 16px;
+}
+
+img {
+  max-height: 5em;
+  margin: 0 auto;
+}
+
+button {
+  padding: 0.5em 1em;
+  background: transparent;
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  border-radius: 1.5em;
+}
+
+.container {
+  max-width: 680px;
+  margin: 1.5em auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  justify-content: center;
+  align-items: center;
+}
+
+.col {
+  flex-direction: column;
+}
+
+table {
+  background: #ffffff;
+  border-radius: 1.5em;
+  padding: 1.5em;
+}
+
+th {
+  text-align: left;
+}
+
+th,
+td {
+  padding: 0.5em;
+}
+
+tr {
+  position: relative;
+}
+
+tr::after {
+  bottom: 0;
+  left: 0;
+  position: absolute;
+  content: "";
+  width: 100%;
+  height: 1px;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+textarea {
+  width: 50%;
+  height: 5em;
+  resize: none;
+  padding: 1.5em;
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  border-radius: 1.5em;
+}
+
+.amazon {
+  color: rgb(255, 94, 0);
+}
+
+.hide {
+  display: none;
+}
